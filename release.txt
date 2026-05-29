@@ -1,0 +1,9 @@
+Release Version 1.0
+
+Completed Features:
+- Login Module
+- Dashboard Module
+- Profile Module
+
+Deployment Date:
+29-May-2026

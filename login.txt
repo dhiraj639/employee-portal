@@ -1,0 +1,11 @@
+Employee Login Module
+
+Fields:
+- Employee ID
+- Password
+
+Status: Under Development
+
+Validation Added:
+- Empty Field Check
+- Password Length Check
